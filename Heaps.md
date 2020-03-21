@@ -27,3 +27,9 @@ Binary heaps can be stored in an array using the following rules:
 
 
 Binary heaps can be used to implement **priority queues**, which are used in graph algorithms like Dijkstra’s Shortest Path and Prim’s Minimum Spanning Tree.
+
+**<span style="text-decoration:underline;">Fibonacci Heaps</span>**
+
+**Fibonacci heaps** were developed in 1984, published in 1987, and got their name from the Fibonacci sequence, which are used in their run time analysis. Fibonacci heaps are a collection of min-heap trees, where each parent is larger than its children. They are similar to binomial heaps, but not as restricted. In Fibonacci heaps, trees can have any shape, whereas they must be binomials in binomial heaps. Fibonacci heaps have better time complexity than both binary and binomial heaps, and are mainly used in Dijkstra's shortest path algorithm.
+
+Fibonacci heaps maintain a pointer to the minimum value (the root of the tree). All tree roots are connected using a circular, doubly-linked list, so all can be accessed using a single "min" pointer. Finding the minimum of the tree takes O(1) time. The merge operation simply links two heaps; the smaller root becomes the parent of the larger root. The insert operation simply adds a new tree with a single node. Delete first decreases the key to -1, then calls extract minimum. Unlike a binomial heap, which consolidates trees after each insert, Fibonacci heap defers consolidation until the next delete-min.
