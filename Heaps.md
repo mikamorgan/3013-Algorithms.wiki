@@ -7,7 +7,7 @@ A **binary heap** is a binary tree that is:
 1. a complete tree; making them well suited to store in an array.
 2. either a **minimum heap** or a **maximum heap**, where all parent nodes must be the minimum (or maximum in a max heap) among all dependent nodes. As new nodes are inserted, data swaps are sometimes needed to maintain this order.
 
-Binary heaps use a** level order** traversal. 
+Binary heaps use a **level order** traversal. 
 
 Binary heaps can be stored in an array using the following rules:
 
