@@ -2,11 +2,11 @@
    * Traversals
 
 * Heaps 
-* * Binary Heaps
-* * Fibonacci Heaps
+   * Binary Heaps
+   * Fibonacci Heaps
 
 * Graph Algorithms
-* * Kruskal's Algorithm
-* * Prim's Algorithm
+   * Kruskal's Algorithm
+   * Prim's Algorithm
 
 * Matrix Multiplication
