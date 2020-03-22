@@ -1,5 +1,10 @@
-Binary Trees
+* Binary Trees
+* * Traversals
 
-Heaps 
+* Heaps 
+* * Binary Heaps
+* * Fibonacci Heaps
 
-Graph Algorithms
+* Graph Algorithms
+* * Kruskal's Algorithm
+* * Prim's Algorithm
