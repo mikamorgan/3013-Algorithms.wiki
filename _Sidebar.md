@@ -1,5 +1,5 @@
 * Binary Trees
-* * Traversals
+ * Traversals
 
 * Heaps 
 * * Binary Heaps
