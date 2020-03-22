@@ -1,5 +1,5 @@
 * Binary Trees
- * Traversals
+* * Traversals
 
 * Heaps 
 * * Binary Heaps
@@ -8,3 +8,5 @@
 * Graph Algorithms
 * * Kruskal's Algorithm
 * * Prim's Algorithm
+
+* Matrix Multiplication
