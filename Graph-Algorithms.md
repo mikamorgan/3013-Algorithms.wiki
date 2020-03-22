@@ -1,7 +1,7 @@
 # Graph Algorithms
 
 ## Kruskal's Algorithm
-Kruskal's algorithm is a greedy algorithm used for finding a minimum spanning tree for a connected, weighted, and undirected graph. Meaning that the algorithm finds the set of edges that forms a tree including every vertex and has the lowest weight possible, without any cycles.
+Kruskal's algorithm is a greedy algorithm used for finding a minimum spanning tree for a ** connected **, ** weighted **, and ** undirected ** graph. Meaning that the algorithm finds the set of edges that forms a tree including every vertex and has the lowest weight possible, without any cycles.
 
 
 
