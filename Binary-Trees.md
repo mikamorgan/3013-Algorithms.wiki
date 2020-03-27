@@ -9,7 +9,7 @@ The nodes directly connected below a node are considered its “children” and 
 
 Each inner node with a left and right child is a subtree of the binary tree.
 
-A binary tree is a tree where each node is restricted to two children, usually called the left and right children. Binary trees allow for quick searching, inserting, and deleting of sorted data, and s[elf-balancing search trees ](http://en.wikipedia.org/wiki/Self-balancing_binary_search_tree)like [AVL](http://en.wikipedia.org/wiki/AVL_tree) and [Red-Black trees](http://en.wikipedia.org/wiki/Red-black_tree) guarantee an upper bound search complexity of O(log(n)).
+A binary tree is a tree where each node is restricted to two children, usually called the left and right children. Binary trees allow for quick searching, inserting, and deleting of sorted data, and s[elf-balancing search trees ](http://en.wikipedia.org/wiki/Self-balancing_binary_search_tree)like [AVL](http://en.wikipedia.org/wiki/AVL_tree) and [Red-Black trees](http://en.wikipedia.org/wiki/Red-black_tree) guarantee an upper bound search complexity of O(log(n)). [Source](http://cslibrary.stanford.edu/110/BinaryTrees.html)
 
 In C++, you can create binary trees using structs and pointers:
 
@@ -38,7 +38,7 @@ A **degenerate** binary tree is when each parent node only has one child. This t
 A **perfect** binary tree is when all interior nodes have two children and all leaves have the same depth, or level.
 
 A **balanced** binary tree is when the left and right subtrees of every node differ in height by no more than one.
-
+[Source](https://en.wikipedia.org/wiki/Binary_tree#Types_of_binary_trees)
 
 **<span style="text-decoration:underline;">Binary Tree Traversals</span>**
 
@@ -59,16 +59,11 @@ In **postorder traversals** nodes are visited Left -> Right -> Node, which can b
 
 ![alt_text](https://cs.msutexas.edu/~mika/images/BT_Post.gif)
 
-**Breadth First (Level Order) Traversals: **In breadth first traversals, nodes are visited from left to right across each level (starting with the root) before moving down to a lower level. A level order traversal of the following binary tree would return [5, 3, 8, 1, 4, 6, 9], as shown below.
+**Breadth First (Level Order) Traversals:** In breadth first traversals, nodes are visited from left to right across each level (starting with the root) before moving down to a lower level. A level order traversal of the following binary tree would return [5, 3, 8, 1, 4, 6, 9], as shown below.
 
 ![alt_text](https://cs.msutexas.edu/~mika/images/BT_LO.gif)
 
-[http://cslibrary.stanford.edu/110/BinaryTrees.html](http://cslibrary.stanford.edu/110/BinaryTrees.html)
-
-[https://www.geeksforgeeks.org/binary-tree-data-structure/](https://www.geeksforgeeks.org/binary-tree-data-structure/)
-
-[https://en.wikipedia.org/wiki/Binary_tree#Types_of_binary_trees](https://en.wikipedia.org/wiki/Binary_tree#Types_of_binary_trees)
-
+[Source](http://cslibrary.stanford.edu/110/BinaryTrees.html)
 
 <!-- Docs to Markdown version 1.0β19 -->
 
