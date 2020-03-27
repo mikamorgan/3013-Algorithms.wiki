@@ -61,17 +61,13 @@ In **postorder traversals** nodes are visited Left -> Right -> Node, which can b
 
 **Breadth First (Level Order) Traversals: **In breadth first traversals, nodes are visited from left to right across each level (starting with the root) before moving down to a lower level. A level order traversal of the following binary tree would return [5, 3, 8, 1, 4, 6, 9], as shown below.
 
-![alt_text](https://cs.msutexas.edu/~mika/images/BT_BO.gif)
+![alt_text](https://cs.msutexas.edu/~mika/images/BT_LO.gif)
 
 [http://cslibrary.stanford.edu/110/BinaryTrees.html](http://cslibrary.stanford.edu/110/BinaryTrees.html)
 
 [https://www.geeksforgeeks.org/binary-tree-data-structure/](https://www.geeksforgeeks.org/binary-tree-data-structure/)
 
 [https://en.wikipedia.org/wiki/Binary_tree#Types_of_binary_trees](https://en.wikipedia.org/wiki/Binary_tree#Types_of_binary_trees)
-
-[https://www.geeksforgeeks.org/binary-heap/](https://www.geeksforgeeks.org/binary-heap/)
-
-[https://www.geeksforgeeks.org/dijkstras-shortest-path-algorithm-greedy-algo-7/](https://www.geeksforgeeks.org/dijkstras-shortest-path-algorithm-greedy-algo-7/)
 
 
 <!-- Docs to Markdown version 1.0β19 -->
