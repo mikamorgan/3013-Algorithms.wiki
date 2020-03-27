@@ -4,6 +4,7 @@ Unlike linear data structures such as arrays, stacks, and queues, trees are hier
 
 Trees are comprised of connected nodes, which contain data and pointers to other nodes. The topmost node of a tree is the “root” and the bottommost nodes are the “leaves”. In this example, 5 is the root node and 1, 4, 6, and 9 are leaf nodes.
 ![alt_text](https://cs.msutexas.edu/~mika/images/Binary-Tree.gif)
+
 The nodes directly connected below a node are considered its “children” and the node directly connected above is a “parent”. For example, 8 is a parent node, 6 is its left child, and 9 is its right child.
 
 Each inner node with a left and right child is a subtree of the binary tree.
@@ -47,20 +48,20 @@ In **preorder traversals** nodes are visited Root -> Left -> Right, which can be
 
 [5, 3, 1, 4, 8, 6, 9], as shown below. Blue nodes are added to the array, while yellow nodes are simply visited.
 
-![alt_text](https://cs.msutexas.edu/~mika/images/BT_Pre.png)
+![alt_text](https://cs.msutexas.edu/~mika/images/BT_Pre.gif)
 
 In **inorder traversals**, nodes are visited Left -> Root -> Right, returning node values in increasing order.  A preorder traversal of the following binary tree would return [1, 3, 4, 5, 6, 8, 9], as shown below.
 
-![alt_text](https://cs.msutexas.edu/~mika/images/BT_IN.png)
+![alt_text](https://cs.msutexas.edu/~mika/images/BT_IN.gif)
 
 
 In **postorder traversals** nodes are visited Left -> Right -> Node, which can be used to get node values in postfix expression for postfix notation and also to delete binary trees. A postorder traversal of the following binary tree would return [1, 4, 3, 6, 9, 8, 5], as shown below. Blue nodes are added to the array, while yellow nodes are simply visited.
 
-![alt_text](https://cs.msutexas.edu/~mika/images/BT_Post.png)
+![alt_text](https://cs.msutexas.edu/~mika/images/BT_Post.gif)
 
 **Breadth First (Level Order) Traversals: **In breadth first traversals, nodes are visited from left to right across each level (starting with the root) before moving down to a lower level. A level order traversal of the following binary tree would return [5, 3, 8, 1, 4, 6, 9], as shown below.
 
-![alt_text](https://cs.msutexas.edu/~mika/images/BT_BO.png)
+![alt_text](https://cs.msutexas.edu/~mika/images/BT_BO.gif)
 
 [http://cslibrary.stanford.edu/110/BinaryTrees.html](http://cslibrary.stanford.edu/110/BinaryTrees.html)
 
