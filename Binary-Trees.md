@@ -3,7 +3,8 @@
 Unlike linear data structures such as arrays, stacks, and queues, trees are hierarchical in nature. 
 
 Trees are comprised of connected nodes, which contain data and pointers to other nodes. The topmost node of a tree is the “root” and the bottommost nodes are the “leaves”. In this example, 5 is the root node and 1, 4, 6, and 9 are leaf nodes.
-https://cs.msutexas.edu/~mika/images/Binary-Tree.gif
+
+![alt_text](https://cs.msutexas.edu/~mika/images/Binary-Tree.gif)
 
 The nodes directly connected below a node are considered its “children” and the node directly connected above is a “parent”. For example, 8 is a parent node, 6 is its left child, and 9 is its right child.
 
@@ -29,7 +30,6 @@ struct node
 
 **<span style="text-decoration:underline;">Types of Binary Trees and Definitions</span>**
 ![alt_text](https://cs.msutexas.edu/~mika/images/BT_Defn.png)
-
 
 A **full,** or **proper,** binary tree is when every node has 0 or 2 children. 
 
