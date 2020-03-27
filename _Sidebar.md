@@ -3,7 +3,7 @@
    * Types and Definitions
    * Traversals
 
-* Graph Algorithms
+* [Graph Algorithms](https://github.com/mikamorgan/3013-Algorithms/wiki/Graph-Algorithms)
    * Kruskal's Algorithm
    * Prim's Algorithm
    * Dijkstra's Shortest Path
