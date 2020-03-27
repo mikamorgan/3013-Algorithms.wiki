@@ -33,16 +33,16 @@ A **full,** or **proper,** binary tree is when every node has 0 or 2 children.
 
 In a **complete** binary tree every level except the last is full, and all nodes on the last level are as far left as possible.
 
-A** degenerate** binary tree is when each parent node only has one child. This tree will behave like a linked list data structure.
+A **degenerate** binary tree is when each parent node only has one child. This tree will behave like a linked list data structure.
 
 A **perfect** binary tree is when all interior nodes have two children and all leaves have the same depth, or level.
 
-A** balanced** binary tree is when the left and right subtrees of every node differ in height by no more than one.
+A **balanced** binary tree is when the left and right subtrees of every node differ in height by no more than one.
 
 
 **<span style="text-decoration:underline;">Binary Tree Traversals</span>**
 
-**Depth First Traversals: **In depth first traversals, nodes of the left or right subtree are followed down all the way to the leaves before traversing back up and to the other subtree. The three types of depth first traversals (DFT) are preorder, inorder, and postorder.
+**Depth First Traversals:** In depth first traversals, nodes of the left or right subtree are followed down all the way to the leaves before traversing back up and to the other subtree. The three types of depth first traversals (DFT) are preorder, inorder, and postorder.
 
 In **preorder traversals** nodes are visited Root -> Left -> Right, which can be used to get node values in prefix expression for prefix notation. A preorder traversal of the following binary tree would return 
 
