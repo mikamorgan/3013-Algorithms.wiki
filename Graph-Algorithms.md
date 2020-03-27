@@ -3,7 +3,7 @@
 ## Kruskal's Algorithm
 Kruskal's algorithm is a greedy algorithm used for finding a minimum spanning tree for a **connected**, **weighted**, and **undirected** graph. Meaning that the algorithm finds the set of edges that forms a tree including every vertex and has the lowest weight possible, without any cycles.
 
-Starting off we have a priority queue with least cost on top of the heap. (Summarize/shorten step description here)
+The algorithm starts with a priority queue, with the lowest cost edge at the top of the heap. Each iteration, the "least cost" edge available is added to the minimum spanning tree, unless it would create a cycle. Any edges that cause cycles are no longer candidates for the tree.
 
 **Insert gif here**
 
