@@ -20,10 +20,7 @@ Binary heaps can be stored in an array using the following rules:
 
 
 
-<p id="gdcalert5" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/Binary-Trees4.png). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert6">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/Binary-Trees4.png "image_tooltip")
+![alt_text](https://cs.msutexas.edu/~mika/images/Heap.png)
 
 
 Binary heaps can be used to implement **priority queues**, which are used in graph algorithms like Dijkstra’s Shortest Path and Prim’s Minimum Spanning Tree.
