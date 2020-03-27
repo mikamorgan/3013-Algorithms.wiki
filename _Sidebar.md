@@ -12,4 +12,4 @@
    * Binary Heaps
    * Fibonacci Heaps
 
-* Matrix Multiplication
+* [Matrix Multiplication](https://github.com/mikamorgan/3013-Algorithms/wiki/Matrix-Multiplication)
