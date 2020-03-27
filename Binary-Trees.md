@@ -3,9 +3,7 @@
 Unlike linear data structures such as arrays, stacks, and queues, trees are hierarchical in nature. 
 
 Trees are comprised of connected nodes, which contain data and pointers to other nodes. The topmost node of a tree is the “root” and the bottommost nodes are the “leaves”. In this example, 5 is the root node and 1, 4, 6, and 9 are leaf nodes.
-
 ![alt_text](https://cs.msutexas.edu/~mika/images/Binary-Tree.gif)
-
 The nodes directly connected below a node are considered its “children” and the node directly connected above is a “parent”. For example, 8 is a parent node, 6 is its left child, and 9 is its right child.
 
 Each inner node with a left and right child is a subtree of the binary tree.
@@ -27,7 +25,6 @@ struct node
 };
 
 
-
 **<span style="text-decoration:underline;">Types of Binary Trees and Definitions</span>**
 ![alt_text](https://cs.msutexas.edu/~mika/images/BT_Defn.png)
 
@@ -42,7 +39,6 @@ A **perfect** binary tree is when all interior nodes have two children and all l
 A** balanced** binary tree is when the left and right subtrees of every node differ in height by no more than one.
 
 
-
 **<span style="text-decoration:underline;">Binary Tree Traversals</span>**
 
 **Depth First Traversals: **In depth first traversals, nodes of the left or right subtree are followed down all the way to the leaves before traversing back up and to the other subtree. The three types of depth first traversals (DFT) are preorder, inorder, and postorder.
@@ -51,34 +47,20 @@ In **preorder traversals** nodes are visited Root -> Left -> Right, which can be
 
 [5, 3, 1, 4, 8, 6, 9], as shown below. Blue nodes are added to the array, while yellow nodes are simply visited.
 
-
-
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/Binary-Trees1.gif). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/Binary-Trees1.gif "image_tooltip")
-
+![alt_text](https://cs.msutexas.edu/~mika/images/BT_Pre.png)
 
 In **inorder traversals**, nodes are visited Left -> Root -> Right, returning node values in increasing order.  A preorder traversal of the following binary tree would return [1, 3, 4, 5, 6, 8, 9], as shown below.
 
-
-
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/Binary-Trees2.gif). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/Binary-Trees2.gif "image_tooltip")
+![alt_text](https://cs.msutexas.edu/~mika/images/BT_IN.png)
 
 
 In **postorder traversals** nodes are visited Left -> Right -> Node, which can be used to get node values in postfix expression for postfix notation and also to delete binary trees. A postorder traversal of the following binary tree would return [1, 4, 3, 6, 9, 8, 5], as shown below. Blue nodes are added to the array, while yellow nodes are simply visited.
 
+![alt_text](https://cs.msutexas.edu/~mika/images/BT_Post.png)
+
 **Breadth First (Level Order) Traversals: **In breadth first traversals, nodes are visited from left to right across each level (starting with the root) before moving down to a lower level. A level order traversal of the following binary tree would return [5, 3, 8, 1, 4, 6, 9], as shown below.
 
-
-
-<p id="gdcalert4" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/Binary-Trees3.gif). Store image on your image server and adjust path/filename if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert5">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/Binary-Trees3.gif "image_tooltip")
+![alt_text](https://cs.msutexas.edu/~mika/images/BT_BO.png)
 
 [http://cslibrary.stanford.edu/110/BinaryTrees.html](http://cslibrary.stanford.edu/110/BinaryTrees.html)
 
