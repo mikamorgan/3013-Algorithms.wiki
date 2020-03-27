@@ -3,12 +3,13 @@
    * Types and Definitions
    * Traversals
 
-* Heaps 
-   * Binary Heaps
-   * Fibonacci Heaps
-
 * Graph Algorithms
    * Kruskal's Algorithm
    * Prim's Algorithm
+   * Dijkstra's Shortest Path
+
+* [Heaps](https://github.com/mikamorgan/3013-Algorithms/wiki/Heaps) 
+   * Binary Heaps
+   * Fibonacci Heaps
 
 * Matrix Multiplication
