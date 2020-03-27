@@ -1,4 +1,4 @@
-* Binary Trees
+* [Binary Trees](https://github.com/mikamorgan/3013-Algorithms/wiki/Binary-Trees)
    * Traversals
 
 * Heaps 
