@@ -5,8 +5,7 @@ Kruskal's algorithm is a greedy algorithm used for finding a minimum spanning tr
 
 The algorithm starts with a priority queue, with the lowest cost edge at the top of the heap. Each iteration, the "least cost" edge available is added to the minimum spanning tree, unless it would create a cycle. Any edges that cause cycles are no longer candidates for the tree.
 
-**Insert gif here**
-
+![alt_text](https://cs.msutexas.edu/~mika/images/MST.gif)
 
 ## Dijkstra’s Shortest Path
 
